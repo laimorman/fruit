@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Discover fresh, colorful fruit and shop our selection.">
+    <title>Fresh Fruit</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <style>
+      .hero-section {
+        min-height: calc(100vh - 3.25rem);
+      }
+
+      .fruit-image {
+        width: 100%;
+        height: auto;
+      }
+
+      .welcome-copy {
+        max-width: 32rem;
+      }
+
+      .shop-button {
+        background-color: #e63946;
+        border-color: #e63946;
+        color: #fff;
+      }
+
+      .shop-button:hover,
+      .shop-button:focus {
+        background-color: #c92f3b;
+        border-color: #c92f3b;
+        color: #fff;
+      }
+
+      .contact-button {
+        background-color: #171717;
+        border-color: #171717;
+        color: #fff;
+      }
+
+      .contact-button:hover,
+      .contact-button:focus {
+        background-color: #333;
+        border-color: #333;
+        color: #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar is-white" role="navigation" aria-label="main navigation">
+      <div class="container">
+        <div class="navbar-brand">
+          <a
+            role="button"
+            class="navbar-burger"
+            aria-label="menu"
+            aria-expanded="false"
+            data-target="main-navigation"
+          >
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+          </a>
+        </div>
+
+        <div id="main-navigation" class="navbar-menu">
+          <div class="navbar-start">
+            <a class="navbar-item" href="https://bulma.io/" aria-label="Bulma home">
+              <img src="https://bulma.io/assets/images/bulma-logo.png" alt="Bulma" width="112" height="28">
+            </a>
+          </div>
+          <div class="navbar-end">
+            <a class="navbar-item" href="#home">Home</a>
+            <a class="navbar-item" href="#fruits">Fruits</a>
+            <a class="navbar-item" href="#services">Services</a>
+            <a class="navbar-item" href="contactUs.html">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main id="home">
+      <section class="section hero-section">
+        <div class="container">
+          <div class="columns is-vcentered is-variable is-8">
+            <div class="column is-5">
+              <div class="welcome-copy">
+                <h1 class="title is-1">Welcome to a world of fresh fruit</h1>
+                <p class="subtitle is-5 has-text-grey" id="services">
+                  Discover nature’s sweetest flavors, carefully selected to bring color, freshness and goodness to your day.
+                </p>
+                <div class="buttons mt-5" id="contact">
+                  <a class="button shop-button is-medium" href="#fruits">Shop now</a>
+                  <a class="button contact-button is-medium" href="contactUs.html">Contact us</a>
+                </div>
+              </div>
+            </div>
+            <div class="column is-7" id="fruits">
+              <img
+                class="fruit-image"
+                src="fruta.png"
+                alt="A colorful plate of fresh fruit, including kiwi, dragon fruit, blueberries and oranges"
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        var burger = document.querySelector('.navbar-burger');
+        var menu = document.getElementById('main-navigation');
+
+        burger.addEventListener('click', function () {
+          var isActive = burger.classList.toggle('is-active');
+          menu.classList.toggle('is-active');
+          burger.setAttribute('aria-expanded', String(isActive));
+        });
+      });
+    </script>
+  </body>
+</html>
